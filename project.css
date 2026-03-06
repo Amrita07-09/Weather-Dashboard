@@ -1,0 +1,36 @@
+*{
+    margin : 0px;
+    padding : 0px;
+}
+body{
+    background-color: #212121;
+     color: white;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+}
+.ticTac{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 7px;
+    
+}
+.box{
+    background-color: white;
+    color: black;
+    width: 100px;
+    height: 100px;
+    display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     font-size: 40px;
+     border-radius: 6px;
+     cursor: pointer;
+}
+#btn{
+    height: 30px;
+    width: 100px;
+    font-weight: bolder;
+}
